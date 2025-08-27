@@ -1,0 +1,277 @@
+{
+    "instaloader": {
+        "node_type": "StoryItem",
+        "version": "4.14.1"
+    },
+    "node": {
+        "__typename": "GraphStoryImage",
+        "audience": "MediaAudience.DEFAULT",
+        "dimensions": {
+            "height": 1920,
+            "width": 1080
+        },
+        "display_resources": [
+            {
+                "config_height": 1137,
+                "config_width": 640,
+                "src": "https://scontent-nrt1-1.cdninstagram.com/v/t51.29350-15/514153212_1285304009605458_3378567227219043232_n.heic?stp=dst-jpg_e35_p640x640_sh0.08_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6ImltYWdlX3VybGdlbi4xNDQweDI1NjAuc2RyLmYyOTM1MC5kZWZhdWx0X2ltYWdlIn0&_nc_ht=scontent-nrt1-1.cdninstagram.com&_nc_cat=106&_nc_oc=Q6cZ2QEi-ZlHI06OjQ4kI0hnvALjkogA5r6BTNt2sPBQlwmbqbHLHc3APn5-IwDm6munoDg&_nc_ohc=zpeMRN-l8JIQ7kNvwHFAczm&_nc_gid=-qkgSS9zhe6TDiRzQUzz2g&edm=AHlfZHwBAAAA&ccb=7-5&oh=00_AfMcLkHcyiFeISjuDolPkAKEGn55uApPLAkgdUNKDNI1ww&oe=686A3F17&_nc_sid=d8d02b"
+            },
+            {
+                "config_height": 1333,
+                "config_width": 750,
+                "src": "https://scontent-nrt1-1.cdninstagram.com/v/t51.29350-15/514153212_1285304009605458_3378567227219043232_n.heic?stp=dst-jpg_e35_p750x750_sh0.08_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6ImltYWdlX3VybGdlbi4xNDQweDI1NjAuc2RyLmYyOTM1MC5kZWZhdWx0X2ltYWdlIn0&_nc_ht=scontent-nrt1-1.cdninstagram.com&_nc_cat=106&_nc_oc=Q6cZ2QEi-ZlHI06OjQ4kI0hnvALjkogA5r6BTNt2sPBQlwmbqbHLHc3APn5-IwDm6munoDg&_nc_ohc=zpeMRN-l8JIQ7kNvwHFAczm&_nc_gid=-qkgSS9zhe6TDiRzQUzz2g&edm=AHlfZHwBAAAA&ccb=7-5&oh=00_AfNbhKiJ14t9BTJYBCjid_2JJYgNA1ljpN1ZvCwGc5cgIg&oe=686A3F17&_nc_sid=d8d02b"
+            },
+            {
+                "config_height": 1920,
+                "config_width": 1080,
+                "src": "https://scontent-nrt1-1.cdninstagram.com/v/t51.29350-15/514153212_1285304009605458_3378567227219043232_n.heic?stp=dst-jpg_e35_p1080x1080_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6ImltYWdlX3VybGdlbi4xNDQweDI1NjAuc2RyLmYyOTM1MC5kZWZhdWx0X2ltYWdlIn0&_nc_ht=scontent-nrt1-1.cdninstagram.com&_nc_cat=106&_nc_oc=Q6cZ2QEi-ZlHI06OjQ4kI0hnvALjkogA5r6BTNt2sPBQlwmbqbHLHc3APn5-IwDm6munoDg&_nc_ohc=zpeMRN-l8JIQ7kNvwHFAczm&_nc_gid=-qkgSS9zhe6TDiRzQUzz2g&edm=AHlfZHwBAAAA&ccb=7-5&oh=00_AfOwUYD_iVJoa0Wjv6FSWciXb3Jne8QpdAJdmJ6pwBsHZw&oe=686A3F17&_nc_sid=d8d02b"
+            }
+        ],
+        "display_url": "https://scontent-nrt1-1.cdninstagram.com/v/t51.29350-15/514153212_1285304009605458_3378567227219043232_n.heic?stp=dst-jpg_e35_p1080x1080_tt6&_nc_ht=scontent-nrt1-1.cdninstagram.com&_nc_cat=106&_nc_oc=Q6cZ2QEi-ZlHI06OjQ4kI0hnvALjkogA5r6BTNt2sPBQlwmbqbHLHc3APn5-IwDm6munoDg&_nc_ohc=zpeMRN-l8JIQ7kNvwHFAczm&_nc_gid=-qkgSS9zhe6TDiRzQUzz2g&edm=AHlfZHwBAAAA&ccb=7-5&oh=00_AfOwUYD_iVJoa0Wjv6FSWciXb3Jne8QpdAJdmJ6pwBsHZw&oe=686A3F17&_nc_sid=d8d02b",
+        "edge_media_to_sponsor_user": {
+            "edges": []
+        },
+        "expiring_at_timestamp": 1751430232,
+        "fact_check_information": null,
+        "fact_check_overall_rating": null,
+        "gating_info": null,
+        "id": "3666860443221360276",
+        "iphone_struct": {
+            "archive_story_deletion_ts": 0,
+            "boost_unavailable_identifier": null,
+            "boost_unavailable_reason": null,
+            "boost_unavailable_reason_v2": null,
+            "can_play_spotify_audio": false,
+            "can_reply": true,
+            "can_reshare": true,
+            "can_see_insights_as_brand": false,
+            "can_send_prompt": false,
+            "can_viewer_save": false,
+            "caption": null,
+            "caption_is_edited": false,
+            "client_cache_key": "MzY2Njg2MDQ0MzIyMTM2MDI3Ng==.3",
+            "coauthor_producer_can_see_organic_insights": false,
+            "coauthor_producers": [],
+            "code": "DLjTiUvI_6U",
+            "commenting_disabled_for_viewer": true,
+            "creative_config": {
+                "camera_facing": "front",
+                "capture_type": "normal",
+                "should_render_try_it_on": false
+            },
+            "crosspost_metadata": {
+                "fb_downstream_use_xpost_metadata": {
+                    "downstream_use_xpost_deny_reason": "NONE"
+                }
+            },
+            "cutout_sticker_info": [],
+            "deleted_reason": 0,
+            "device_timestamp": 146799061352280,
+            "expiring_at": 1751430232,
+            "fb_aggregated_comment_count": 0,
+            "fb_aggregated_like_count": 0,
+            "fbid": 18072929939295775,
+            "filter_type": 0,
+            "gen_ai_detection_method": {
+                "detection_method": "NONE"
+            },
+            "has_high_risk_gen_ai_inform_treatment": false,
+            "has_liked": false,
+            "has_privately_liked": false,
+            "has_translation": false,
+            "hide_view_all_comment_entrypoint": false,
+            "id": "3666860443221360276_373896408",
+            "ig_media_sharing_disabled": false,
+            "image_versions2": {
+                "candidates": [
+                    {
+                        "height": 2560,
+                        "scans_profile": "e35",
+                        "url": "https://scontent-nrt1-1.cdninstagram.com/v/t51.29350-15/514153212_1285304009605458_3378567227219043232_n.heic?se=8&stp=dst-jpg_e35_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6IlNUT1JZLmltYWdlX3VybGdlbi4xNDQweDI1NjAuc2RyLmYyOTM1MC5kZWZhdWx0X2ltYWdlIn0&_nc_ht=scontent-nrt1-1.cdninstagram.com&_nc_cat=106&_nc_oc=Q6cZ2QH6HX965qs6v2RUjpWpLhviE5MpjD6EoUViEYBwmR5sXeTLmLlfWdjyprvQzhE1zKU&_nc_ohc=zpeMRN-l8JIQ7kNvwHFAczm&_nc_gid=bPDE8y58QHljeeYQnyvU3w&edm=ANmP7GQBAAAA&ccb=7-5&ig_cache_key=MzY2Njg2MDQ0MzIyMTM2MDI3Ng%3D%3D.3-ccb7-5&oh=00_AfP600TBlK_9YtcVnc6eZPd_GAQrskLW30wt_qqANVPNLw&oe=686A3F17&_nc_sid=982cc7",
+                        "width": 1440
+                    },
+                    {
+                        "height": 1333,
+                        "scans_profile": "e35",
+                        "url": "https://scontent-nrt1-1.cdninstagram.com/v/t51.29350-15/514153212_1285304009605458_3378567227219043232_n.heic?stp=dst-jpg_e35_p750x750_sh0.08_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6IlNUT1JZLmltYWdlX3VybGdlbi4xNDQweDI1NjAuc2RyLmYyOTM1MC5kZWZhdWx0X2ltYWdlIn0&_nc_ht=scontent-nrt1-1.cdninstagram.com&_nc_cat=106&_nc_oc=Q6cZ2QH6HX965qs6v2RUjpWpLhviE5MpjD6EoUViEYBwmR5sXeTLmLlfWdjyprvQzhE1zKU&_nc_ohc=zpeMRN-l8JIQ7kNvwHFAczm&_nc_gid=bPDE8y58QHljeeYQnyvU3w&edm=ANmP7GQBAAAA&ccb=7-5&ig_cache_key=MzY2Njg2MDQ0MzIyMTM2MDI3Ng%3D%3D.3-ccb7-5&oh=00_AfOefnRIsYDyYuKsJbdtcf5U_SDszZkB2sv-dgg1uCbv2A&oe=686A3F17&_nc_sid=982cc7",
+                        "width": 750
+                    }
+                ]
+            },
+            "integrity_review_decision": "pending",
+            "invited_coauthor_producers": [],
+            "is_comments_gif_composer_enabled": false,
+            "is_cutout_sticker_allowed": false,
+            "is_first_take": false,
+            "is_from_discovery_surface": false,
+            "is_in_profile_grid": false,
+            "is_open_to_public_submission": false,
+            "is_organic_product_tagging_eligible": false,
+            "is_paid_partnership": false,
+            "is_photo_mash_story": false,
+            "is_post_live_clips_media": false,
+            "is_quicksnap_recap": false,
+            "is_reel_media": true,
+            "is_reshare_of_text_post_app_media_in_ig": false,
+            "is_rollcall_v2": false,
+            "is_superlative": false,
+            "is_tagged_media_shared_to_viewer_profile_grid": false,
+            "is_terminal_video_segment": false,
+            "is_viewer_mentioned": false,
+            "is_visual_reply_commenter_notice_enabled": true,
+            "lat": 46.416666666667,
+            "like_and_view_counts_disabled": false,
+            "lng": 11.433333333333,
+            "location": {
+                "address": "",
+                "city": "",
+                "external_source": "facebook_places",
+                "facebook_places_id": 342653886071561,
+                "has_viewer_saved": false,
+                "lat": 46.416666666667,
+                "lng": 11.433333333333,
+                "name": "Deutschnofen",
+                "pk": 342653886071561,
+                "short_name": "Deutschnofen"
+            },
+            "media_attributions_data": [],
+            "media_type": 1,
+            "mezql_token": "",
+            "music_metadata": null,
+            "open_carousel_show_follow_button": false,
+            "organic_tracking_token": "eyJ2ZXJzaW9uIjo1LCJwYXlsb2FkIjp7ImlzX2FuYWx5dGljc190cmFja2VkIjp0cnVlLCJ1dWlkIjoiNzUzYzUzODMwNTY4NDA4NGE4ODI5OGJhMjdhNDM3YzczNjY2ODYwNDQzMjIxMzYwMjc2Iiwic2VydmVyX3Rva2VuIjoiMTc1MTQxMDE3NDQzNnwzNjY2ODYwNDQzMjIxMzYwMjc2fDc1NzIzNjcyMTIwfDNkNzI3NzM4NzBlNGE0ODJkMDk0NDliNjRmYWUxOTY2NDI1MTlmYjdhYjExOTRlZGM0MjcxMTc1MjNjNWYzMGQifSwic2lnbmF0dXJlIjoiIn0=",
+            "original_height": 2560,
+            "original_media_has_visual_reply_media": false,
+            "original_width": 1440,
+            "pk": 3666860443221360276,
+            "product_suggestions": [],
+            "product_type": "story",
+            "profile_grid_control_enabled": false,
+            "reel_mentions": [
+                {
+                    "display_type": "mention_username",
+                    "end_time_ms": 86400.0,
+                    "height": 0.023629254000000002,
+                    "is_fb_sticker": 0,
+                    "is_hidden": 0,
+                    "is_pinned": 0,
+                    "is_sticker": 0,
+                    "rotation": 0.0,
+                    "start_time_ms": 0.0,
+                    "user": {
+                        "full_name": "Eggental - Val d'Ega | Dolomites - S\u00fcdtirol",
+                        "id": "1535829661",
+                        "is_private": false,
+                        "is_verified": false,
+                        "pk": 1535829661,
+                        "pk_id": "1535829661",
+                        "profile_pic_id": "3621984423701886201_1535829661",
+                        "profile_pic_url": "https://scontent-nrt1-1.cdninstagram.com/v/t51.2885-19/491428591_18499840609021662_96037482164612131_n.jpg?stp=dst-jpg_e0_s150x150_tt6&_nc_ht=scontent-nrt1-1.cdninstagram.com&_nc_cat=106&_nc_oc=Q6cZ2QH6HX965qs6v2RUjpWpLhviE5MpjD6EoUViEYBwmR5sXeTLmLlfWdjyprvQzhE1zKU&_nc_ohc=DQce5bdOxuUQ7kNvwFEczrY&_nc_gid=bPDE8y58QHljeeYQnyvU3w&edm=ANmP7GQBAAAA&ccb=7-5&ig_cache_key=GO_aSh3e7ubLgblBACNsi8mUMVUBbvEnAQAB-ccb7-5&oh=00_AfN1jkan1ymRrTNIG50d7TE2h_EHzfNGvK3Nx51th67rrg&oe=686A47FC&_nc_sid=982cc7",
+                        "strong_id__": "1535829661",
+                        "username": "eggental_valdega"
+                    },
+                    "width": 0.29148105,
+                    "x": 0.48428944,
+                    "y": 0.8799531500000001,
+                    "z": 1
+                }
+            ],
+            "sharing_friction_info": {
+                "bloks_app_url": null,
+                "sharing_friction_payload": null,
+                "should_have_sharing_friction": false
+            },
+            "shop_routing_user_id": null,
+            "should_request_ads": false,
+            "should_show_author_pog_for_tagged_media_shared_to_profile_grid": false,
+            "show_one_tap_fb_share_tooltip": true,
+            "story_locations": [
+                {
+                    "end_time_ms": 86400.0,
+                    "height": 0.03499869,
+                    "is_fb_sticker": 0,
+                    "is_hidden": 0,
+                    "is_pinned": 0,
+                    "is_sticker": 1,
+                    "location": {
+                        "address": "",
+                        "city": "",
+                        "external_source": "facebook_places",
+                        "facebook_places_id": 342653886071561,
+                        "has_viewer_saved": false,
+                        "lat": 46.416666666667,
+                        "lng": 11.433333333333,
+                        "name": "Deutschnofen",
+                        "pk": 342653886071561,
+                        "short_name": "Deutschnofen"
+                    },
+                    "rotation": 0.0,
+                    "start_time_ms": 0.0,
+                    "width": 0.28672087,
+                    "x": 0.5,
+                    "y": 0.83914846,
+                    "z": 0
+                }
+            ],
+            "strong_id__": "3666860443221360276_373896408",
+            "supports_reel_reactions": true,
+            "taken_at": 1751343832,
+            "timeline_pinned_user_ids": [],
+            "user": {
+                "id": "373896408",
+                "is_private": false,
+                "pk": 373896408,
+                "strong_id__": "373896408"
+            },
+            "video_sticker_locales": []
+        },
+        "is_video": false,
+        "media_overlay_info": null,
+        "media_preview": "ABgqlCVIQEG49BU4jptwoCY7kgD/AD9K1bM0hQvy7hzxkUVHKStruBIOByPX39KKzuXYrTag6oTt2ehzTJLhrnaw4wOnv3qqFZwA3JpWiKr8oOcUiiWQ8EOcKxzhfUfXFFVhIf4hg+9FKwBv9KuG5jx0OcetZ4pBTAefmyfT/GimDo34fzooEf/Z",
+        "muting_info": null,
+        "owner": {
+            "followed_by_viewer": true,
+            "id": "373896408",
+            "profile_pic_url": "https://scontent-nrt1-1.cdninstagram.com/v/t51.2885-19/456420876_1806583276418535_5604960174961228194_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_ht=scontent-nrt1-1.cdninstagram.com&_nc_cat=103&_nc_oc=Q6cZ2QEi-ZlHI06OjQ4kI0hnvALjkogA5r6BTNt2sPBQlwmbqbHLHc3APn5-IwDm6munoDg&_nc_ohc=fobdZR4TpWsQ7kNvwG4l7Po&_nc_gid=-qkgSS9zhe6TDiRzQUzz2g&edm=AHlfZHwBAAAA&ccb=7-5&oh=00_AfPA7ny34ZeegW2CHeKsBuTGaTlxqIPofo_LCo8lsyIgXg&oe=686A210E&_nc_sid=d8d02b",
+            "requested_by_viewer": false,
+            "username": "michaelmeusburger"
+        },
+        "sensitivity_friction_info": null,
+        "sharing_friction_info": {
+            "bloks_app_url": null,
+            "should_have_sharing_friction": false
+        },
+        "story_app_attribution": null,
+        "story_cta_url": null,
+        "story_view_count": null,
+        "taken_at_timestamp": 1751343832,
+        "tappable_objects": [
+            {
+                "__typename": "GraphTappableLocation",
+                "attribution": null,
+                "custom_title": null,
+                "height": 0.03499869,
+                "id": "342653886071561",
+                "rotation": 0.0,
+                "short_name": "",
+                "width": 0.28672087,
+                "x": 0.5,
+                "y": 0.83914846
+            },
+            {
+                "__typename": "GraphTappableMention",
+                "attribution": null,
+                "custom_title": null,
+                "full_name": "Eggental - Val d'Ega | Dolomites - S\u00fcdtirol",
+                "height": 0.023629254000000002,
+                "is_private": false,
+                "rotation": 0.0,
+                "username": "eggental_valdega",
+                "width": 0.29148105,
+                "x": 0.48428944,
+                "y": 0.8799531500000001
+            }
+        ],
+        "tracking_token": "eyJ2ZXJzaW9uIjo1LCJwYXlsb2FkIjp7ImlzX2FuYWx5dGljc190cmFja2VkIjp0cnVlLCJ1dWlkIjoiMDYzZDA1MjY5ZGMwNGYzYWI0OWM5NGRhMGZiYmVhMzczNjY2ODYwNDQzMjIxMzYwMjc2Iiwic2VydmVyX3Rva2VuIjoiMTc1MTQxMDE3Mjg3M3wzNjY2ODYwNDQzMjIxMzYwMjc2fDc1NzIzNjcyMTIwfGJhZjllY2YyMmI3ZTQ0NzExMzVhZTQ5ZjA2NjIxODU0YTY3NDZjMDBlOGYwMzNlNzNhZjgyNjQ5OWQ5ODk5N2MifSwic2lnbmF0dXJlIjoiIn0="
+    }
+}
